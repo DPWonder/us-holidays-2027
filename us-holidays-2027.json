@@ -1,0 +1,135 @@
+[
+  {
+    "date": "2027-01-01",
+    "weekday": "Friday",
+    "name": "New Year's Day",
+    "federal": true,
+    "federal_offices_closed": "2027-01-01"
+  },
+  {
+    "date": "2027-01-18",
+    "weekday": "Monday",
+    "name": "Martin Luther King Jr. Day",
+    "federal": true,
+    "federal_offices_closed": "2027-01-18"
+  },
+  {
+    "date": "2027-02-14",
+    "weekday": "Sunday",
+    "name": "Valentine's Day",
+    "federal": false,
+    "federal_offices_closed": ""
+  },
+  {
+    "date": "2027-02-15",
+    "weekday": "Monday",
+    "name": "Presidents' Day",
+    "federal": true,
+    "federal_offices_closed": "2027-02-15"
+  },
+  {
+    "date": "2027-03-17",
+    "weekday": "Wednesday",
+    "name": "St. Patrick's Day",
+    "federal": false,
+    "federal_offices_closed": ""
+  },
+  {
+    "date": "2027-03-28",
+    "weekday": "Sunday",
+    "name": "Easter Sunday",
+    "federal": false,
+    "federal_offices_closed": ""
+  },
+  {
+    "date": "2027-05-09",
+    "weekday": "Sunday",
+    "name": "Mother's Day",
+    "federal": false,
+    "federal_offices_closed": ""
+  },
+  {
+    "date": "2027-05-31",
+    "weekday": "Monday",
+    "name": "Memorial Day",
+    "federal": true,
+    "federal_offices_closed": "2027-05-31"
+  },
+  {
+    "date": "2027-06-19",
+    "weekday": "Saturday",
+    "name": "Juneteenth",
+    "federal": true,
+    "federal_offices_closed": "2027-06-18"
+  },
+  {
+    "date": "2027-06-20",
+    "weekday": "Sunday",
+    "name": "Father's Day",
+    "federal": false,
+    "federal_offices_closed": ""
+  },
+  {
+    "date": "2027-07-04",
+    "weekday": "Sunday",
+    "name": "Independence Day",
+    "federal": true,
+    "federal_offices_closed": "2027-07-05"
+  },
+  {
+    "date": "2027-09-06",
+    "weekday": "Monday",
+    "name": "Labor Day",
+    "federal": true,
+    "federal_offices_closed": "2027-09-06"
+  },
+  {
+    "date": "2027-10-11",
+    "weekday": "Monday",
+    "name": "Columbus Day / Indigenous Peoples' Day",
+    "federal": true,
+    "federal_offices_closed": "2027-10-11"
+  },
+  {
+    "date": "2027-10-31",
+    "weekday": "Sunday",
+    "name": "Halloween",
+    "federal": false,
+    "federal_offices_closed": ""
+  },
+  {
+    "date": "2027-11-11",
+    "weekday": "Thursday",
+    "name": "Veterans Day",
+    "federal": true,
+    "federal_offices_closed": "2027-11-11"
+  },
+  {
+    "date": "2027-11-25",
+    "weekday": "Thursday",
+    "name": "Thanksgiving",
+    "federal": true,
+    "federal_offices_closed": "2027-11-25"
+  },
+  {
+    "date": "2027-12-25",
+    "weekday": "Saturday",
+    "name": "Christmas Day",
+    "federal": true,
+    "federal_offices_closed": "2027-12-24"
+  },
+  {
+    "date": "2027-12-31",
+    "weekday": "Friday",
+    "name": "New Year's Eve",
+    "federal": false,
+    "federal_offices_closed": ""
+  },
+  {
+    "date": "2028-01-01",
+    "weekday": "Saturday",
+    "name": "New Year's Day 2028",
+    "federal": true,
+    "federal_offices_closed": "2027-12-31"
+  }
+]
