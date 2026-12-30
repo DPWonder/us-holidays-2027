@@ -1,0 +1,187 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Greetigo//Closed Days//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Closed days 2027
+BEGIN:VEVENT
+UID:closed-2027-01-01@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:New Year's Day
+DESCRIPTION:Closed: federal offices\, Federal Reserve Banks\, Post Offices 
+ and stock market.\nFrom greetigo.com/federal-holidays-2027\, read on the o
+ fficial pages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-01-18@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Martin Luther King Jr. Day
+DESCRIPTION:Closed: federal offices\, Federal Reserve Banks\, Post Offices 
+ and stock market.\nFrom greetigo.com/federal-holidays-2027\, read on the o
+ fficial pages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-02-15@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Presidents' Day
+DESCRIPTION:Closed: federal offices\, Federal Reserve Banks\, Post Offices 
+ and stock market.\nFrom greetigo.com/federal-holidays-2027\, read on the o
+ fficial pages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-03-26@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+SUMMARY:Good Friday: stock market closed
+DESCRIPTION:Closed: stock market.\nOpen: federal offices\, Federal Reserve 
+ Banks and Post Offices.\nFrom greetigo.com/federal-holidays-2027\, read on
+  the official pages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-05-31@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Memorial Day
+DESCRIPTION:Closed: federal offices\, Federal Reserve Banks\, Post Offices 
+ and stock market.\nFrom greetigo.com/federal-holidays-2027\, read on the o
+ fficial pages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-06-18@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Juneteenth (observed): federal offices and stock market closed
+DESCRIPTION:Closed: federal offices and stock market.\nOpen: Federal Reserv
+ e Banks and Post Offices.\nFrom greetigo.com/federal-holidays-2027\, read 
+ on the official pages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-06-19@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Juneteenth: Post Offices closed
+DESCRIPTION:Closed: Post Offices.\nFrom greetigo.com/federal-holidays-2027\
+ , read on the official pages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-07-05@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Independence Day (observed)
+DESCRIPTION:Closed: federal offices\, Federal Reserve Banks\, Post Offices 
+ and stock market.\nFrom greetigo.com/federal-holidays-2027\, read on the o
+ fficial pages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-09-06@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20270906
+DTEND;VALUE=DATE:20270907
+SUMMARY:Labor Day
+DESCRIPTION:Closed: federal offices\, Federal Reserve Banks\, Post Offices 
+ and stock market.\nFrom greetigo.com/federal-holidays-2027\, read on the o
+ fficial pages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-10-11@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Columbus Day / Indigenous Peoples' Day: federal offices\, Federal R
+ eserve Banks and Post Offices closed
+DESCRIPTION:Closed: federal offices\, Federal Reserve Banks and Post Office
+ s.\nOpen: stock market.\nFrom greetigo.com/federal-holidays-2027\, read on
+  the official pages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-11-11@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20271111
+DTEND;VALUE=DATE:20271112
+SUMMARY:Veterans Day: federal offices\, Federal Reserve Banks and Post Offi
+ ces closed
+DESCRIPTION:Closed: federal offices\, Federal Reserve Banks and Post Office
+ s.\nOpen: stock market.\nFrom greetigo.com/federal-holidays-2027\, read on
+  the official pages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-11-25@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:Thanksgiving
+DESCRIPTION:Closed: federal offices\, Federal Reserve Banks\, Post Offices 
+ and stock market.\nFrom greetigo.com/federal-holidays-2027\, read on the o
+ fficial pages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-12-24@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+SUMMARY:Christmas Day (observed): federal offices and stock market closed
+DESCRIPTION:Closed: federal offices and stock market.\nOpen: Federal Reserv
+ e Banks and Post Offices.\nFrom greetigo.com/federal-holidays-2027\, read 
+ on the official pages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-12-25@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:Christmas Day: Post Offices closed
+DESCRIPTION:Closed: Post Offices.\nFrom greetigo.com/federal-holidays-2027\
+ , read on the official pages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+BEGIN:VEVENT
+UID:closed-2027-12-31@greetigo.com
+DTSTAMP:20261230T162207Z
+DTSTART;VALUE=DATE:20271231
+DTEND;VALUE=DATE:20280101
+SUMMARY:New Year's Day 2028 (observed): federal offices closed
+DESCRIPTION:Closed: federal offices.\nOpen: Federal Reserve Banks and stock
+  market.\nFrom greetigo.com/federal-holidays-2027\, read on the official p
+ ages on December 30\, 2026.
+TRANSP:TRANSPARENT
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+END:VEVENT
+END:VCALENDAR
